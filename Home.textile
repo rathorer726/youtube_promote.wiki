@@ -1,4 +1,4 @@
-``﻿<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html>
 <head>
 <style>
@@ -195,6 +195,6 @@ width: 100%;
     </div>
 </div>
         
-    <!-- #endregion Jssor Slider End -->``
+    <!-- #endregion Jssor Slider End -->
 </body>
-</html>`
+</html>
